@@ -1,0 +1,8 @@
+{
+  "name": "hof-migration",
+  "version": "1.0.0",
+  "description": "Visa routes, full costs in dirhams and points for moving from Dubai to the USA, Canada or Australia.",
+  "mcpServers": {
+    "hof-migration": { "httpUrl": "https://www.hofmigration.com/mcp" }
+  }
+}
