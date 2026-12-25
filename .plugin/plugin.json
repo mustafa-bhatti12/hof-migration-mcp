@@ -1,0 +1,10 @@
+{
+  "name": "hof-migration",
+  "version": "1.0.0",
+  "description": "Visa routes, full costs in dirhams and points for moving from Dubai to the USA, Canada or Australia.",
+  "author": { "name": "HOF Migration", "url": "https://www.hofmigration.com" },
+  "homepage": "https://www.hofmigration.com/integrations",
+  "repository": "https://github.com/mustafa-bhatti12/hof-migration-mcp",
+  "license": "MIT",
+  "logo": "logo.png"
+}

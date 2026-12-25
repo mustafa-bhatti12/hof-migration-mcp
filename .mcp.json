@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "hof-migration": { "type": "http", "url": "https://www.hofmigration.com/mcp" }
+  }
+}
